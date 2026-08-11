@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: #000000;
+    text-decoration: none;
+    margin-right: 14px;
+    padding: 5px 14px;
+}
+
+a:hover {
+    color: white;
+    background: rgba(255, 255, 255,0.1);
+}
+
+nav {
+    text-align: center;
+    padding: 14px 20px;
+    background: #7690e6;
+}
